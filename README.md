@@ -4,7 +4,7 @@ I'm a junior database administrator based in Salé, Morocco, and I'm **looking f
 
 I trained in database administration with JobInTech at ENSIAS, after a diploma in software development. I'm now learning the fundamentals of AI.
 
-## Featured project
+## Featured projects
 
 ### [♟ ChessOpener](https://github.com/benfarahmeryem-svg/chess-openings)
 
@@ -15,6 +15,15 @@ A web app for learning chess openings, with a real SQLite database running in th
 - **Phone app:** installable, and works offline
 
 **[Try the live demo](https://benfarahmeryem-svg.github.io/chess-openings/)**
+
+### [🚗 Tariq](https://github.com/benfarahmeryem-svg/tariq)
+
+An Android app that prepares you for the Moroccan driving theory exam.
+
+- **Practice:** 174 questions with spaced repetition, plus mock exams
+- **Reminders:** adapt to your goal, streak and exam date
+- **Smart widget:** answer a question from the home screen
+- **Private:** works offline, and progress stays on the phone
 
 ## Skills
 

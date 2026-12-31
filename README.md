@@ -25,6 +25,8 @@ An Android app that prepares you for the Moroccan driving theory exam.
 - **Smart widget:** answer a question from the home screen
 - **Private:** works offline, and progress stays on the phone
 
+**[Download for Android](https://github.com/benfarahmeryem-svg/tariq/releases/latest/download/Tariq.apk)**
+
 ## Skills
 
 | Area | Tools |
